@@ -29,7 +29,7 @@
     "web-vitals": "6.2.3"
   },
   "devDependencies": {
-    "flow-bin": "0.340.0",
+    "flow-bin": "0.343.0",
     "gh-pages": "6.3.0",
     "npm-check-updates": "23.1.1",
     "rimraf": "6.1.4",
