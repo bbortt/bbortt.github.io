@@ -207,8 +207,8 @@ importers:
         version: 6.2.3
     devDependencies:
       flow-bin:
-        specifier: 0.340.0
-        version: 0.340.0
+        specifier: 0.343.0
+        version: 0.343.0
       gh-pages:
         specifier: 6.3.0
         version: 6.3.0
@@ -3007,8 +3007,8 @@ packages:
   flatted@3.4.3:
     resolution: {integrity: sha512-/zipXxyO6rGvuNGDiULY9MvEGSkb2gaG4GGH4ygMi0ZZzyMHdUZBmntJmx5x1G2VuPytCwGN4xsJP6cw+sK+vQ==}
 
-  flow-bin@0.340.0:
-    resolution: {integrity: sha512-XourZh2487go6B2RTIssruf5iH1rVATg7IdE8CGfMbey/93RJR5HTsqQEgVK33lmGhew8fTRLZmeSEyMVubMpw==}
+  flow-bin@0.343.0:
+    resolution: {integrity: sha512-JNu0HcN40ffhgWr91AwxNIHMLaEtq6uny2ubdPhH2xXoMba21px930aFmIUw1c5ui9S5LFN/AW04S6RwUkUw6w==}
     engines: {node: '>=0.10.0'}
     hasBin: true
 
@@ -9322,7 +9322,7 @@ snapshots:
 
   flatted@3.4.3: {}
 
-  flow-bin@0.340.0: {}
+  flow-bin@0.343.0: {}
 
   follow-redirects@1.15.11(debug@4.4.3(supports-color@8.1.1)):
     optionalDependencies:
